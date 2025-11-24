@@ -1,0 +1,12 @@
+Program Example8;
+Var i : Integer;
+Var s : String;
+Var data : Bytes;
+Begin
+  i := 2 ** 10;
+  // apply remainder operators
+  i := i % 3;
+  Repeat
+    i := i MOD 2;
+  Until i = 0;
+End.
